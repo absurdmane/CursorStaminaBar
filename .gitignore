@@ -1,0 +1,14 @@
+# Machine-specific settings (game path)
+local.psd1
+
+# Logs
+*.log
+
+# IDE / tools
+.vs/
+.vscode/
+.idea/
+.claude/
+
+# Nexus page drafts, images and release zips (kept locally)
+nexus/

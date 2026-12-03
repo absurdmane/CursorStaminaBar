@@ -1,0 +1,4 @@
+# Copy to local.psd1 (git-ignored) and set the game folder, if install.ps1 does not find it in Steam.
+@{
+    GameDir = 'D:\SteamLibrary\steamapps\common\QueensDomain'
+}
